@@ -1,0 +1,38 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+  sql:
+    init:
+      mode: never
+
+logging:
+  level:
+    root: WARN
+    ch.hslu.enlab.enlab_app: INFO
+
+download:
+  town:
+    url: "http://localhost/dummy-town.zip"
+    dir: "./build/test-data/town"
+    filename: "town.zip"
+    csvFilename: "town.csv"
+  building-address:
+    url: "http://localhost/dummy-building-address.zip"
+    dir: "./build/test-data/building-address"
+    filename: "building-address.zip"
+    csvFilename: "building-address.csv"

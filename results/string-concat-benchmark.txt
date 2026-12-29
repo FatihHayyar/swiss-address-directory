@@ -1,0 +1,5 @@
+Benchmark                                         Mode  Cnt    Score     Error  Units
+StringConcatenationBenchmark.simpleConcatenation  avgt    5   21.087 ±  12.332  ns/op
+StringConcatenationBenchmark.stringBuffer         avgt    5   27.462 ±   1.266  ns/op
+StringConcatenationBenchmark.stringBuilder        avgt    5   27.858 ±   2.415  ns/op
+StringConcatenationBenchmark.stringFormat         avgt    5  186.344 ± 288.893  ns/op
